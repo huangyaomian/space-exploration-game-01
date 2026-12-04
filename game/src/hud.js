@@ -138,7 +138,7 @@ export function drawHud(ctx, W, H, game, ship, world, surveyDone, surveyTotal) {
   ctx.font = '12px system-ui, sans-serif';
   ctx.fillStyle = '#d8e8f8';
   game.log.slice(-5).forEach((line, i) => {
-    ctx.fillText(line.slice(0, 40), W - logW + 2, 56 + i * 18);
+    ctx.fillText(line.slice(0, 36), W - logW + 2, 56 + i * 18);
   });
   if (game.log.length === 0) {
     ctx.fillStyle = '#7e93a8';
